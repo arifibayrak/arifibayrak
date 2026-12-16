@@ -1,16 +1,16 @@
 # Arif İsmail Bayrak
 
-Co-founder of [Stacksquare](https://stacksquare.ai), based in London. I bring founders, investors and operators into the same room, and I build the software that runs those rooms.
+Co-founder of [Stacksquare](https://stacksquare.ai), based in London. I build enterprise AI applications in private equity value creation, and I bring founders, investors and operators into the same room.
 
 ## What I'm building
+
+**Enterprise AI applications** · Built as part of my work in private equity value creation.
 
 **[Stacksquare](https://stacksquare.ai)** · Co-founder
 
 An events organization for people building in London: fireside chats, expert sessions, peer gatherings and hackathons. Every session is read through four lenses: technology stack, capital, strategy and psychology. Co-founded with [Kerem Özkefeli](https://www.linkedin.com/in/keremozkefeli).
 
-**[Orchestra Hackathon London](https://orchestra.stacksquare.ai)** · by Stacksquare
-
-A selective one-day hackathon for builders, researchers and founders. Take a real partner problem, build the agents that run it, and show it working by the end of the day. Four challenges: enterprise, generative media, built world, and free for all.
+**[Orchestra](https://orchestra.stacksquare.ai)** · One-day AI agents hackathon in London.
 
 **[The Quadrant](https://thequadrant.fm)**
 
